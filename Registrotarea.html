@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Registro Videojuegos</title>
+    </head>
+    <body>
+        <h1>Torneo de videojuegos</h1>
+        <form>
+        <table border = "1" cellpadding ="8">
+            <tr>
+            <label><td>Nombre jugador: </td></label>
+            <td><input type="text" name="nombre" minlength="3" maxlength="15" placeholder="Escribe tu nombre: " required></td>
+            </tr>
+            <tr>
+                <label><td>Correo:</td></label>
+                <td><input type="email" placeholder="Escribe tu correo: " required></td>
+            </tr>
+            <tr>
+                <label><td>Edad:
+                </td></label>
+                <td><input type="number"placeholder="Escribe tu edad:" min="15" max="99" required>
+            </tr>
+            <tr>
+                <label><td>Nickname:
+                </td></label>
+                <td><input type="text" placeholder="Escribe tu nickname" required>
+            </tr>
+            <tr>
+                <label><td>Categoria:</td></label>
+                <td><input type="radio" name="categoria" required>principiante
+                <input type="radio" name="categoria" required>Intermedio
+            <input type="radio" name="categoria" required>Experto</td>
+            </tr>
+            <tr>
+                <label><td>Juegos favoritos:</td></label>
+                <td><input type="checkbox" required>fifa
+                    <input type="checkbox" required>LoL
+                    <input type="checkbox" required>Minecraft</td>
+            </tr>
+            <tr>
+                <label><td>fecha inscripcion</td></label>
+                <td><input type="date" placeholder="mm/dd/2025" required></td>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align: center;">
+                <button type="submit">enviar</button>
+                <button type="reset">Restablecer</button></td>
+            </tr>
+            </table></form>
+            <br>
+    </body>
+</html>
